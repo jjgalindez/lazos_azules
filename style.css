@@ -1,0 +1,750 @@
+/* ============================================================
+   LAZOS AZULES - Estilos Personalizados
+   Complementa Bootstrap 5.3 con la identidad visual de marca.
+   ============================================================ */
+
+/* ---------- 1. VARIABLES CSS (Tokens de Diseño) ---------- */
+:root {
+  /* Colores de Marca */
+  --la-primary: #0D8BCA;
+  --la-primary-dark: #0A6FA3;
+  --la-primary-light: #E8F4FA;
+  --la-primary-lighter: #EFF6FB;
+  --la-secondary: #064C72;
+  --la-whatsapp: #25D366;
+  --la-whatsapp-dark: #1EBE57;
+  --la-text-dark: #212529;
+  --la-text-muted: #6c757d;
+  --la-text-light: #FFFFFF;
+  --la-bg-light: #F8F9FA;
+  --la-bg-white: #FFFFFF;
+  --la-border-light: #E2E8F0;
+  --la-shadow-sm: 0 2px 8px rgba(13, 139, 202, 0.08);
+  --la-shadow-md: 0 4px 20px rgba(13, 139, 202, 0.12);
+  --la-shadow-lg: 0 8px 32px rgba(13, 139, 202, 0.15);
+  --la-radius-sm: 8px;
+  --la-radius-md: 12px;
+  --la-radius-lg: 20px;
+  --la-radius-pill: 50px;
+  --la-transition: all 0.3s ease;
+}
+
+/* ---------- 2. RESET Y BASE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* Compensa navbar sticky */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--la-text-dark);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* ---------- 3. TIPOGRAFÍA ---------- */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.section-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--la-primary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.section-heading {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--la-text-dark);
+  margin-bottom: 1rem;
+}
+
+.section-description {
+  font-size: 1.05rem;
+  color: var(--la-text-muted);
+  max-width: 650px;
+}
+
+/* ---------- 4. NAVBAR ---------- */
+.navbar-lazos {
+  background-color: var(--la-bg-white);
+  padding: 0.8rem 0;
+  transition: var(--la-transition);
+}
+
+.navbar-lazos.scrolled {
+  box-shadow: var(--la-shadow-md);
+}
+
+.navbar-lazos .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--la-text-dark);
+  letter-spacing: -0.5px;
+  text-decoration: none;
+}
+
+/* Estilos para el logo en el navbar */
+.navbar-lazos .navbar-brand img {
+  transition: transform 0.3s ease;
+}
+
+.navbar-lazos .navbar-brand:hover img {
+  transform: scale(1.05);
+}
+
+.navbar-lazos .brand-icon {
+  color: var(--la-primary);
+  font-size: 1.6rem;
+}
+
+.navbar-lazos .nav-link {
+  font-weight: 500;
+  color: var(--la-text-dark) !important;
+  padding: 0.5rem 1rem !important;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-lazos .nav-link:hover,
+.navbar-lazos .nav-link.active {
+  color: var(--la-primary) !important;
+}
+
+/* Indicador de enlace activo */
+.navbar-lazos .nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 1rem;
+  right: 1rem;
+  height: 3px;
+  background-color: var(--la-primary);
+  border-radius: 2px;
+}
+
+/* ---------- 5. BOTONES ---------- */
+.btn-whatsapp {
+  background-color: var(--la-whatsapp);
+  color: var(--la-text-light);
+  font-weight: 600;
+  border: none;
+  border-radius: var(--la-radius-pill);
+  padding: 0.6rem 1.5rem;
+  transition: var(--la-transition);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--la-whatsapp-dark);
+  color: var(--la-text-light);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
+}
+
+.btn-primary-lazos {
+  background-color: var(--la-primary);
+  color: var(--la-text-light);
+  font-weight: 600;
+  border: none;
+  border-radius: var(--la-radius-pill);
+  padding: 0.6rem 1.5rem;
+  transition: var(--la-transition);
+  text-decoration: none;
+}
+
+.btn-primary-lazos:hover {
+  background-color: var(--la-primary-dark);
+  color: var(--la-text-light);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(13, 139, 202, 0.35);
+}
+
+.btn-outline-lazos {
+  background-color: transparent;
+  color: var(--la-text-dark);
+  font-weight: 600;
+  border: 2px solid var(--la-text-dark);
+  border-radius: var(--la-radius-pill);
+  padding: 0.55rem 1.5rem;
+  transition: var(--la-transition);
+  text-decoration: none;
+}
+
+.btn-outline-lazos:hover {
+  background-color: var(--la-text-dark);
+  color: var(--la-text-light);
+  transform: translateY(-2px);
+}
+
+.btn-white-lazos {
+  background-color: var(--la-bg-white);
+  color: var(--la-primary);
+  font-weight: 700;
+  border: none;
+  border-radius: var(--la-radius-pill);
+  padding: 0.75rem 2rem;
+  transition: var(--la-transition);
+  text-decoration: none;
+}
+
+.btn-white-lazos:hover {
+  background-color: var(--la-primary-light);
+  color: var(--la-primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+}
+
+/* ---------- 6. HERO SECTION ---------- */
+.hero-section {
+  background: linear-gradient(135deg, var(--la-primary-lighter) 0%, #dbedf8 50%, var(--la-primary-light) 100%);
+  min-height: calc(100vh - 72px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Elemento decorativo de fondo */
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(13, 139, 202, 0.06) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-section::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(13, 139, 202, 0.04) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--la-text-dark);
+}
+
+.hero-section h1 .text-highlight {
+  color: var(--la-primary);
+}
+
+.hero-section .hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--la-text-muted);
+  line-height: 1.8;
+}
+
+.hero-image-wrapper {
+  position: relative;
+}
+
+.hero-image-wrapper img {
+  max-height: 480px;
+  width: auto;
+  filter: drop-shadow(0 20px 40px rgba(13, 139, 202, 0.2));
+  animation: heroFloat 4s ease-in-out infinite;
+}
+
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+/* ---------- 7. SECCIÓN PRODUCTOS ---------- */
+.productos-section {
+  background-color: var(--la-bg-white);
+  padding: 5rem 0;
+}
+
+.producto-card {
+  background-color: var(--la-bg-white);
+  border: 1px solid var(--la-border-light);
+  border-radius: var(--la-radius-md);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  transition: var(--la-transition);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.producto-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--la-shadow-lg);
+  border-color: var(--la-primary);
+}
+
+.producto-card .card-icon {
+  width: 72px;
+  height: 72px;
+  background: var(--la-primary-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.25rem;
+  transition: var(--la-transition);
+}
+
+.producto-card:hover .card-icon {
+  background: var(--la-primary);
+}
+
+.producto-card .card-icon i {
+  font-size: 1.8rem;
+  color: var(--la-primary);
+  transition: var(--la-transition);
+}
+
+.producto-card:hover .card-icon i {
+  color: var(--la-text-light);
+}
+
+.producto-card h5 {
+  font-weight: 700;
+  color: var(--la-text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.producto-card p {
+  color: var(--la-text-muted);
+  font-size: 0.92rem;
+  flex-grow: 1;
+  margin-bottom: 1.25rem;
+}
+
+.producto-card .btn-whatsapp {
+  font-size: 0.88rem;
+  padding: 0.5rem 1.25rem;
+  align-self: center;
+}
+
+/* ---------- 8. SECCIÓN VIDEOS ---------- */
+.videos-section {
+  background-color: var(--la-bg-light);
+  padding: 5rem 0;
+}
+
+.video-card {
+  background: var(--la-bg-white);
+  border-radius: var(--la-radius-md);
+  overflow: hidden;
+  box-shadow: var(--la-shadow-sm);
+  transition: var(--la-transition);
+  height: 100%;
+}
+
+.video-card:hover {
+  box-shadow: var(--la-shadow-md);
+  transform: translateY(-4px);
+}
+
+/* Contenedor responsive para videos 16:9 */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; /* Ratio 16:9 */
+  height: 0;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.video-card .video-info {
+  padding: 1.25rem;
+}
+
+.video-card .video-info h5 {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--la-text-dark);
+  margin-bottom: 0.25rem;
+}
+
+.video-card .video-info p {
+  font-size: 0.88rem;
+  color: var(--la-text-muted);
+  margin-bottom: 0;
+}
+
+/* ---------- 9. SECCIÓN DESCARGA GRATIS ---------- */
+.descarga-section {
+  padding: 5rem 0;
+  background-color: var(--la-bg-white);
+}
+
+.descarga-card {
+  background: linear-gradient(135deg, var(--la-primary) 0%, var(--la-secondary) 100%);
+  border-radius: var(--la-radius-lg);
+  padding: 3rem 2.5rem;
+  color: var(--la-text-light);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decoración de fondo en la card de descarga */
+.descarga-card::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.descarga-card::after {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  left: -40px;
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.descarga-card .descarga-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--la-text-light);
+  padding: 0.35rem 1rem;
+  border-radius: var(--la-radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1.25rem;
+}
+
+.descarga-card h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.descarga-card p {
+  font-size: 1rem;
+  opacity: 0.9;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.descarga-card .btn-white-lazos {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- 10. SECCIÓN QUIÉNES SOMOS ---------- */
+.info-section {
+  background-color: var(--la-bg-light);
+  padding: 5rem 0;
+}
+
+.info-card {
+  background: var(--la-bg-white);
+  border-radius: var(--la-radius-md);
+  padding: 2rem;
+  height: 100%;
+  border: 1px solid var(--la-border-light);
+  transition: var(--la-transition);
+}
+
+.info-card:hover {
+  box-shadow: var(--la-shadow-md);
+  border-color: var(--la-primary);
+}
+
+.info-card .info-icon {
+  width: 56px;
+  height: 56px;
+  background: var(--la-primary-light);
+  border-radius: var(--la-radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.info-card .info-icon i {
+  font-size: 1.5rem;
+  color: var(--la-primary);
+}
+
+.info-card h5 {
+  font-weight: 700;
+  color: var(--la-text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.info-card p {
+  color: var(--la-text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+/* ---------- 11. FOOTER ---------- */
+.footer-lazos {
+  background-color: var(--la-bg-white);
+  border-top: 1px solid var(--la-border-light);
+  padding: 3.5rem 0 0;
+}
+
+.footer-lazos h5 {
+  font-weight: 700;
+  color: var(--la-text-dark);
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+}
+
+.footer-lazos p,
+.footer-lazos a {
+  color: var(--la-text-muted);
+  font-size: 0.92rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-lazos a:hover {
+  color: var(--la-primary);
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 0.85rem;
+}
+
+.footer-contact-item i {
+  color: var(--la-primary);
+  font-size: 1rem;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+/* Contenedor del mapa en el footer */
+.footer-map {
+  border-radius: var(--la-radius-md);
+  overflow: hidden;
+  box-shadow: var(--la-shadow-sm);
+  border: 1px solid var(--la-border-light);
+}
+
+.footer-map iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+}
+
+.footer-bottom {
+  background-color: var(--la-bg-light);
+  padding: 1.25rem 0;
+  margin-top: 2.5rem;
+}
+
+.footer-bottom p {
+  color: var(--la-text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+/* ---------- 12. BOTÓN FLOTANTE WHATSAPP ---------- */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: var(--la-whatsapp);
+  color: var(--la-text-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+  z-index: 9999;
+  transition: var(--la-transition);
+  text-decoration: none;
+  animation: whatsappPulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+  background-color: var(--la-whatsapp-dark);
+  color: var(--la-text-light);
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+}
+
+@keyframes whatsappPulse {
+  0% { box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
+  50% { box-shadow: 0 4px 25px rgba(37, 211, 102, 0.6); }
+  100% { box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
+}
+
+/* ---------- 13. ANIMACIONES DE SCROLL (Fade In) ---------- */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay escalonado para listas de cards */
+.fade-in-up.delay-1 { transition-delay: 0.1s; }
+.fade-in-up.delay-2 { transition-delay: 0.2s; }
+.fade-in-up.delay-3 { transition-delay: 0.3s; }
+
+/* ---------- 14. UTILIDADES ADICIONALES ---------- */
+.text-primary-lazos {
+  color: var(--la-primary) !important;
+}
+
+.bg-primary-lazos {
+  background-color: var(--la-primary) !important;
+}
+
+.divider {
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--la-primary), var(--la-primary-dark));
+  border-radius: 2px;
+  margin-bottom: 1.5rem;
+}
+
+.divider-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- 15. MEDIA QUERIES ---------- */
+
+/* Tablets y pantallas medianas */
+@media (max-width: 991.98px) {
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-image-wrapper img {
+    max-height: 350px;
+  }
+
+  .section-heading {
+    font-size: 1.7rem;
+  }
+
+  .descarga-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .descarga-card h3 {
+    font-size: 1.35rem;
+  }
+}
+
+/* Móviles */
+@media (max-width: 767.98px) {
+  .hero-section {
+    min-height: auto;
+    padding: 3rem 0;
+  }
+
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-image-wrapper img {
+    max-height: 280px;
+    margin-bottom: 2rem;
+  }
+
+  .section-heading {
+    font-size: 1.5rem;
+  }
+
+  .productos-section,
+  .videos-section,
+  .descarga-section,
+  .info-section {
+    padding: 3.5rem 0;
+  }
+
+  .descarga-card {
+    padding: 2rem 1.25rem;
+    text-align: center;
+  }
+
+  .descarga-card h3 {
+    font-size: 1.25rem;
+  }
+
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    font-size: 1.5rem;
+    bottom: 18px;
+    right: 18px;
+  }
+
+  .navbar-lazos .nav-link.active::after {
+    display: none;
+  }
+}
+
+/* Pantallas grandes */
+@media (min-width: 1200px) {
+  .hero-section h1 {
+    font-size: 3.2rem;
+  }
+}

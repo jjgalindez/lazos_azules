@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Lazos Azules | Flipbooks de Emociones para Niños con Autismo</title>
+    <meta name="description"
+        content="Flipbooks interactivos y guías de apoyo para el manejo emocional de niños con autismo Nivel 1 y 2. Descarga recursos gratuitos y descubre nuestros materiales en Lazos Azules.">
+    <meta name="keywords"
+        content="autismo, flipbooks, emociones, niños, TEA, pictogramas, guía de apoyo, regulación emocional">
+    <meta name="author" content="Lazos Azules">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Lazos Azules | Flipbooks de Emociones para Niños con Autismo">
+    <meta property="og:description"
+        content="Flipbooks interactivos y guías de apoyo para el manejo emocional de niños con autismo Nivel 1 y 2.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://www.lazosazules.com">
+
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!--
+         NAVBAR - Navegación Principal
+         -->
+    <nav class="navbar navbar-expand-lg navbar-lazos sticky-top shadow-sm" id="navbar-principal">
+        <div class="container">
+
+            <!-- Logo + Nombre de Marca -->
+            <a class="navbar-brand" href="#">
+                <!-- ⬇️ LOGO: Reemplaza el <i> por tu imagen de logo. Medidas recomendadas: 40x40px -->
+                <img src="assets/Logo.png" alt="Logo Lazos Azules" width="180" height="100">
+                <!-- <i class="bi bi-puzzle-fill brand-icon"></i> -->
+                LAZOS AZULES
+            </a>
+
+            <!-- Botón hamburguesa (móvil) -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                aria-controls="navbarMain" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Enlaces de Navegación -->
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#productos" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Productos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#productos">Flipbooks de Emociones</a></li>
+                            <li><a class="dropdown-item" href="#productos">Guía de Apoyo</a></li>
+                            <li><a class="dropdown-item" href="#productos">Material Descargable</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#videos">Nuestros Videos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#libro-gratis">Recursos Gratuitos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+
+                <!-- Botón CTA WhatsApp en Navbar -->
+                <div class="d-flex mt-3 mt-lg-0">
+                    <a href="https://wa.me/573507245723?text=Hola%2C%20me%20interesa%20conocer%20los%20productos%20de%20Lazos%20Azules"
+                        target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="btn-whatsapp-navbar">
+                        <i class="bi bi-whatsapp"></i> Contactar por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!--
+         HERO SECTION - Sección Principal
+         -->
+    <section class="hero-section" id="inicio">
+        <div class="container">
+            <div class="row align-items-center flex-column-reverse flex-lg-row">
+
+                <!-- Columna Izquierda: Texto y CTAs -->
+                <div class="col-lg-6 mt-5 mt-lg-0 text-center text-lg-start">
+                    <h1>
+                        ¡Descubre el Mundo de las Emociones en
+                        <span class="text-highlight">LAZOS AZULES!</span>
+                    </h1>
+                    <p class="hero-subtitle mt-3 mb-4 pe-lg-5">
+                        Flipbooks Interactivos y Guías de Apoyo para Niños con Autismo (Nivel 1 y 2). Comunícate,
+                        Entiende, Regula.
+                    </p>
+
+                    <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
+                        <a href="https://wa.me/573507245723?text=Hola%2C%20quiero%20ver%20el%20cat%C3%A1logo%20de%20Lazos%20Azules"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg px-4 shadow"
+                            id="btn-catalogo-hero">
+                            <i class="bi bi-whatsapp"></i> Ver Catálogo en WhatsApp
+                        </a>
+                        <a href="#informacion" class="btn btn-outline-lazos btn-lg px-4" id="btn-info-hero">
+                            Más Información
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Imagen del Producto -->
+                <div class="col-lg-6 text-center">
+                    <div class="hero-image-wrapper">
+                        <img src="assets/Portada.jpeg"
+                            alt="Tablet mostrando un flipbook digital de Lazos Azules con un muñeco interactivo enseñando emociones a niños"
+                            class="img-fluid" loading="eager" width="600" height="480">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--
+         SECCIÓN 1: NUESTROS PRODUCTOS ESTRELLA
+         -->
+    <section class="productos-section" id="productos">
+        <div class="container">
+
+            <!-- Encabezado de Sección -->
+            <div class="text-center mb-5 fade-in-up">
+                <p class="section-title">Lo que ofrecemos</p>
+                <h2 class="section-heading">Nuestros Productos Estrella</h2>
+                <div class="divider divider-center"></div>
+                <p class="section-description mx-auto">
+                    Herramientas diseñadas con amor para ayudar a niños con autismo a comprender y regular sus
+                    emociones.
+                </p>
+            </div>
+
+            <!-- Cards de Productos -->
+            <div class="row g-4">
+
+                <!-- Producto 1: Flipbooks de Emociones -->
+                <div class="col-md-6 col-lg-4 fade-in-up delay-1">
+                    <div class="producto-card">
+                        <div class="card-icon">
+                            <i class="bi bi-book-half"></i>
+                        </div>
+                        <h5>Flipbooks de Emociones</h5>
+                        <p>Beneficio de emociones, emociones y a niños con Autismo. Herramientas interactivas para el
+                            reconocimiento y regulación emocional en niveles 1 y 2.</p>
+                        <a href="https://wa.me/573507245723?text=Hola%2C%20me%20interesan%20los%20Flipbooks%20de%20Emociones"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"
+                            id="btn-comprar-flipbooks">
+                            <i class="bi bi-whatsapp"></i> Comprar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 2: Guía de Apoyo (Incluida) -->
+                <div class="col-md-6 col-lg-4 fade-in-up delay-2">
+                    <div class="producto-card">
+                        <div class="card-icon">
+                            <i class="bi bi-journal-check"></i>
+                        </div>
+                        <h5>Guía de Apoyo (Incluida)</h5>
+                        <p>Beneficio de interactivos y guías para niños con TEA. Incluye preguntas reflexivas,
+                            instrucciones de uso y procesos antes, durante y después de la lectura.</p>
+                        <a href="https://wa.me/573507245723?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20la%20Gu%C3%ADa%20de%20Apoyo"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" id="btn-comprar-guia">
+                            <i class="bi bi-whatsapp"></i> Comprar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 3: Material Descargable -->
+                <div class="col-md-6 col-lg-4 fade-in-up delay-3">
+                    <div class="producto-card">
+                        <div class="card-icon">
+                            <i class="bi bi-cloud-arrow-down"></i>
+                        </div>
+                        <h5>Material Descargable</h5>
+                        <p>Beneficios de descargar material complementario: pictogramas, imágenes de rutinas y material
+                            de apoyo visual para el día a día.</p>
+                        <a href="https://wa.me/573507245723?text=Hola%2C%20me%20interesa%20el%20Material%20Descargable"
+                            target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp"
+                            id="btn-comprar-material">
+                            <i class="bi bi-whatsapp"></i> Comprar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--
+         SECCIÓN 2: VIDEOS INFORMATIVOS
+         -->
+    <section class="videos-section" id="videos">
+        <div class="container">
+
+            <!-- Encabezado de Sección -->
+            <div class="text-center mb-5 fade-in-up">
+                <p class="section-title">Aprende con nosotros</p>
+                <h2 class="section-heading">Videos Informativos con Nuestro Amigo Interactivo</h2>
+                <div class="divider divider-center"></div>
+                <p class="section-description mx-auto">
+                    Nuestro muñeco interactivo te guía en el mundo de las emociones. Mira nuestros videos para aprender
+                    más.
+                </p>
+            </div>
+
+            <!-- Videos de YouTube -->
+            <div class="row g-4 justify-content-center">
+
+                <!-- Video 1 -->
+                <div class="col-md-6 fade-in-up delay-1">
+                    <div class="video-card">
+                        <div class="video-wrapper">
+                            <iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/ihPatEwYEPA?si=yKRrkLH8FReNPKlR"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="video-info">
+                            <h5>Flipbooks de Emociones para Niños</h5>
+                            <p>Videos en YouTube</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--
+         SECCIÓN 3: DESCARGA TU GUÍA GRATIS
+         -->
+    <section class="descarga-section" id="libro-gratis">
+        <div class="container">
+            <div class="row justify-content-center fade-in-up">
+                <div class="col-lg-8">
+                    <div class="descarga-card">
+                        <span class="descarga-badge">📘 Recursos Gratuitos</span>
+                        <h3>Empieza Hoy: Descarga Nuestro Recurso Gratuito de Primeros Pasos en Autismo.</h3>
+                        <p>
+                            Una guía introductoria con información esencial sobre el autismo,
+                            consejos prácticos para el día a día y actividades iniciales para
+                            comenzar a trabajar las emociones con tu hijo o estudiante.
+                        </p>
+                        <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                            <!-- Botón PDF -->
+                            <a href="assets/pdf/Documento-Gratis.pdf" download class="btn btn-white-lazos"
+                                id="btn-descargar-pdf">
+                                <i class="bi bi-file-earmark-pdf me-2"></i>
+                                Descargar Material de Apoyo
+                            </a>
+
+                            <!-- Botón Libro en línea -->
+                            <a href="https://heyzine.com/flip-book/6867374a8d.html" target="_blank"
+                                class="btn btn-white-lazos">
+                                <i class="bi bi-book me-2"></i>
+                                Ver Libro en Línea
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--
+         SECCIÓN 4: INFORMACIÓN Y QUIÉNES SOMOS
+         -->
+    <section class="info-section" id="informacion">
+        <div class="container">
+
+            <!-- Encabezado de Sección -->
+            <div class="text-center mb-5 fade-in-up">
+                <p class="section-title">Conócenos</p>
+                <h2 class="section-heading">Información y Quiénes Somos</h2>
+                <div class="divider divider-center"></div>
+            </div>
+
+            <!-- Cards Informativas -->
+            <div class="row g-4">
+
+                <!-- Nuestra Misión -->
+                <div class="col-md-6 fade-in-up delay-1">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+                        <h5>Nuestra Misión</h5>
+                        <p>
+                            En Lazos Azules acompañamos a familias, cuidadores y educadores en el desarrollo
+                            integral de niños y niñas con Trastorno del Espectro Autista (TEA), brindando recursos
+                            educativos, herramientas emocionales y estrategias prácticas que favorecen la comunicación,
+                            la autorregulación y el aprendizaje. Nuestro compromiso es crear materiales
+                            accesibles y significativos que promuevan la inclusión, fortalezcan los vínculos
+                            familiares y contribuyan al bienestar de cada niño, reconociendo y valorando su
+                            individualidad.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Autismo Nivel 1 y 2 -->
+                <div class="col-md-6 fade-in-up delay-2">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="bi bi-heart-pulse"></i>
+                        </div>
+                        <h5>Autismo Nivel 1 y 2</h5>
+                        <p>
+                            Autismo Nivel 1 y 2 son clasificaciones del espectro autista que requieren
+                            diferentes niveles de apoyo. Nuestros flipbooks están diseñados
+                            específicamente para adaptar el contenido emocional a cada nivel,
+                            asegurando la comprensión y el progreso. El Nivel 1 requiere apoyo
+                            moderado y el Nivel 2 apoyo sustancial en comunicación e interacción social.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--
+         FOOTER - Pie de Página
+         -->
+    <footer class="footer-lazos" id="contacto">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Columna 1: Contacto -->
+                <div class="col-lg-4 col-md-6">
+                    <h5>Contacto</h5>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <span>350 724 5723</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-instagram"></i>
+                        <a href="https://www.tiktok.com/@lazosazules01" target="_blank"
+                            rel="noopener noreferrer">@lazosazules01</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <a href="mailto:lazosazules01@gmail.com">lazosazules01@gmail.com</a>
+                    </div>
+                </div>
+
+                <!-- Columna 2: Ubicación -->
+                <div class="col-lg-4 col-md-6">
+                    <h5>Ubicación</h5>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>Popayán, Colombia</span>
+                    </div>
+                    <p class="text-muted ms-4" style="font-size: 0.88rem;">
+                        Realizamos envíos a todo Colombia y ventas digitales a cualquier lugar del mundo.
+                    </p>
+                </div>
+
+                <!-- Columna 3: Mapa -->
+                <div class="col-lg-4 col-md-12">
+                    <h5>Encuéntranos</h5>
+                    <div class="footer-map">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7972.112144923765!2d-76.5748782066372!3d2.488392628496575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1782256175314!5m2!1ses-419!2sco"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            title="Ubicación de Lazos Azules en Popayán, Colombia">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer Bottom (Copyright) -->
+        <div class="footer-bottom text-center">
+            <div class="container">
+                <p>&copy; 2026 — Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!--
+         BOTÓN FLOTANTE DE WHATSAPP
+         -->
+    <a href="https://wa.me/573507245723?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Lazos%20Azules"
+        target="_blank" rel="noopener noreferrer" class="whatsapp-float" id="btn-whatsapp-flotante"
+        aria-label="Contactar por WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!--
+         SCRIPTS
+          -->
+    <!-- Bootstrap 5.3 JS Bundle (incluye Popper.js) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script: Animaciones de scroll (Intersection Observer) -->
+    <script>
+        // Animación Fade-In al hacer scroll
+        document.addEventListener('DOMContentLoaded', function () {
+            const fadeElements = document.querySelectorAll('.fade-in-up');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px 0px -50px 0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            fadeElements.forEach(function (el) {
+                observer.observe(el);
+            });
+        });
+
+        // Navbar: Agregar sombra al hacer scroll
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar-principal');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Navbar: Actualizar enlace activo según la sección visible
+        window.addEventListener('scroll', function () {
+            const sections = document.querySelectorAll('section[id], footer[id]');
+            const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
+            let currentSection = '';
+
+            sections.forEach(function (section) {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(function (link) {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + currentSection) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Cerrar menú móvil al hacer click en un enlace
+        document.querySelectorAll('.navbar-nav .nav-link').forEach(function (link) {
+            link.addEventListener('click', function () {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse.classList.contains('show')) {
+                    var bsCollapse = new bootstrap.Collapse(navbarCollapse, { toggle: true });
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>

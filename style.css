@@ -1,9 +1,9 @@
-/* ============================================================
+/* 
    LAZOS AZULES - Estilos Personalizados
    Complementa Bootstrap 5.3 con la identidad visual de marca.
-   ============================================================ */
+    */
 
-/* ---------- 1. VARIABLES CSS (Tokens de Diseño) ---------- */
+/*  1. VARIABLES CSS (Tokens de Diseño)  */
 :root {
   /* Colores de Marca */
   --la-primary: #0D8BCA;
@@ -29,7 +29,7 @@
   --la-transition: all 0.3s ease;
 }
 
-/* ---------- 2. RESET Y BASE ---------- */
+/*  2. RESET Y BASE  */
 * {
   margin: 0;
   padding: 0;
@@ -48,7 +48,7 @@ body {
   line-height: 1.7;
 }
 
-/* ---------- 3. TIPOGRAFÍA ---------- */
+/*  3. TIPOGRAFÍA  */
 h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   line-height: 1.3;
@@ -76,7 +76,7 @@ h1, h2, h3, h4, h5, h6 {
   max-width: 650px;
 }
 
-/* ---------- 4. NAVBAR ---------- */
+/*  4. NAVBAR  */
 .navbar-lazos {
   background-color: var(--la-bg-white);
   padding: 0.8rem 0;
@@ -137,7 +137,7 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: 2px;
 }
 
-/* ---------- 5. BOTONES ---------- */
+/*  5. BOTONES  */
 .btn-whatsapp {
   background-color: var(--la-whatsapp);
   color: var(--la-text-light);
@@ -212,7 +212,7 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
 }
 
-/* ---------- 6. HERO SECTION ---------- */
+/*  6. HERO SECTION  */
 .hero-section {
   background: linear-gradient(135deg, var(--la-primary-lighter) 0%, #dbedf8 50%, var(--la-primary-light) 100%);
   min-height: calc(100vh - 72px);
@@ -280,7 +280,7 @@ h1, h2, h3, h4, h5, h6 {
   50% { transform: translateY(-12px); }
 }
 
-/* ---------- 7. SECCIÓN PRODUCTOS ---------- */
+/*  7. SECCIÓN PRODUCTOS  */
 .productos-section {
   background-color: var(--la-bg-white);
   padding: 5rem 0;
@@ -349,7 +349,7 @@ h1, h2, h3, h4, h5, h6 {
   align-self: center;
 }
 
-/* ---------- 8. SECCIÓN VIDEOS ---------- */
+/*  8. SECCIÓN VIDEOS  */
 .videos-section {
   background-color: var(--la-bg-light);
   padding: 5rem 0;
@@ -404,7 +404,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 0;
 }
 
-/* ---------- 9. SECCIÓN DESCARGA GRATIS ---------- */
+/*  9. SECCIÓN DESCARGA GRATIS  */
 .descarga-section {
   padding: 5rem 0;
   background-color: var(--la-bg-white);
@@ -476,7 +476,7 @@ h1, h2, h3, h4, h5, h6 {
   z-index: 1;
 }
 
-/* ---------- 10. SECCIÓN QUIÉNES SOMOS ---------- */
+/*  10. SECCIÓN QUIÉNES SOMOS  */
 .info-section {
   background-color: var(--la-bg-light);
   padding: 5rem 0;
@@ -525,7 +525,7 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.7;
 }
 
-/* ---------- 11. FOOTER ---------- */
+/*  11. FOOTER  */
 .footer-lazos {
   background-color: var(--la-bg-white);
   border-top: 1px solid var(--la-border-light);
@@ -591,7 +591,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 0;
 }
 
-/* ---------- 12. BOTÓN FLOTANTE WHATSAPP ---------- */
+/*  12. BOTÓN FLOTANTE WHATSAPP  */
 .whatsapp-float {
   position: fixed;
   bottom: 25px;
@@ -625,7 +625,7 @@ h1, h2, h3, h4, h5, h6 {
   100% { box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); }
 }
 
-/* ---------- 13. ANIMACIONES DE SCROLL (Fade In) ---------- */
+/*  13. ANIMACIONES DE SCROLL (Fade In)  */
 .fade-in-up {
   opacity: 0;
   transform: translateY(30px);
@@ -642,7 +642,7 @@ h1, h2, h3, h4, h5, h6 {
 .fade-in-up.delay-2 { transition-delay: 0.2s; }
 .fade-in-up.delay-3 { transition-delay: 0.3s; }
 
-/* ---------- 14. UTILIDADES ADICIONALES ---------- */
+/*  14. UTILIDADES ADICIONALES  */
 .text-primary-lazos {
   color: var(--la-primary) !important;
 }
@@ -664,7 +664,7 @@ h1, h2, h3, h4, h5, h6 {
   margin-right: auto;
 }
 
-/* ---------- 15. MEDIA QUERIES ---------- */
+/*  15. MEDIA QUERIES  */
 
 /* Tablets y pantallas medianas */
 @media (max-width: 991.98px) {
